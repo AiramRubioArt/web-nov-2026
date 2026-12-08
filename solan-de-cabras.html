@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Airam Rubio’s portfolio. Selected screen projects.">
+  <title>Solán de Cabras · Airam Rubio</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./project-video.js" defer></script>
+  <script src="./project-images.js" defer></script>
+  <script src="./site-language.js" defer></script>
+</head>
+<body>
+  <div class="site-paper" aria-hidden="true"></div>
+  <a class="skip" href="#contenido">Skip to content</a>
+  <header class="header wrap">
+    <div class="brand"><span>Airam Rubio</span><small class="brand-subtitle">Art Dept | Set Dec | Graphic Design | 3D Design | Construction plans</small></div>
+    <svg class="ink-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+          <filter id="printed-ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+            <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="11" result="noise"/>
+            <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .7 0 0 0 .51" result="grain"/>
+            <feComposite in="SourceGraphic" in2="grain" operator="in"/>
+          </filter>
+        </defs>
+      </svg>
+    <nav aria-label="Main navigation">
+      <a href="./projects-index.html">Index</a>
+      <a href="./index.html#work">Work</a>
+      <a href="./index.html#about">About</a>
+    </nav>
+  </header>
+  <main id="contenido" class="wrap">
+    <article class="detail">
+      <a class="back" href="./index.html#title-solan-de-cabras">Back to Work</a>
+      <header class="detail-heading">
+        <h1>Solán de Cabras</h1>
+        <dl class="credits">
+              <div><dt>Format</dt><dd>Commercial</dd></div>
+              <div><dt>Worked</dt><dd>Nov 2026</dd></div>
+              <div><dt>Release</dt><dd>2026</dd></div>
+              <div><dt>Role</dt><dd>Assistant Art Director</dd></div>
+              <div><dt>Production</dt><dd>DHC Films</dd></div>
+              <div><dt>Client</dt><dd>Solán de Cabras</dd></div>
+              <div class="credit-video"><dt>Video</dt><dd><a href="https://www.instagram.com/reel/DgIILFKiIhF/" target="_blank" rel="noopener noreferrer">Instagram</a></dd></div>
+          </dl>
+      </header>
+      <div class="project-media-pair" style="--cover-track: 0.5625fr; --video-track: 0.5625fr; --video-ratio: 9 / 16">
+        <img class="project-cover" src="./assets/covers/solan-de-cabras.webp" alt="Solán de Cabras — project cover" width="720" height="1280" decoding="async">
+        <div class="project-video project-video-vertical">
+          <button type="button" class="video-preview" id="video-1" data-embed-src="https://www.instagram.com/reel/DgIILFKiIhF/embed/" aria-label="Play the Solán de Cabras commercial">
+            <img src="./assets/covers/solan-de-cabras.webp" alt="" width="720" height="1280">
+            <span class="video-play" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

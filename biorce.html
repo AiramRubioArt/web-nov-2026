@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Airam Rubio’s portfolio. Selected screen projects.">
+  <title>Biorce · Airam Rubio</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./project-video.js" defer></script>
+  <script src="./project-images.js" defer></script>
+  <script src="./site-language.js" defer></script>
+</head>
+<body>
+  <div class="site-paper" aria-hidden="true"></div>
+  <a class="skip" href="#contenido">Skip to content</a>
+  <header class="header wrap">
+    <div class="brand"><span>Airam Rubio</span><small class="brand-subtitle">Art Dept | Set Dec | Graphic Design | 3D Design | Construction plans</small></div>
+    <svg class="ink-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+          <filter id="printed-ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+            <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="11" result="noise"/>
+            <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .7 0 0 0 .51" result="grain"/>
+            <feComposite in="SourceGraphic" in2="grain" operator="in"/>
+          </filter>
+        </defs>
+      </svg>
+    <nav aria-label="Main navigation">
+      <a href="./projects-index.html">Index</a>
+      <a href="./index.html#work">Work</a>
+      <a href="./index.html#about">About</a>
+    </nav>
+  </header>
+  <main id="contenido" class="wrap">
+    <article class="detail">
+      <a class="back" href="./index.html#title-biorce">Back to Work</a>
+      <header class="detail-heading">
+        <h1>Biorce</h1>
+        <dl class="credits">
+              <div><dt>Format</dt><dd>Commercial</dd></div>
+              <div><dt>Worked</dt><dd>Mar 2026</dd></div>
+              <div><dt>Release</dt><dd>Date unavailable</dd></div>
+              <div><dt>Role</dt><dd>Art Director</dd></div>
+              <div><dt>Director</dt><dd>Sara Larrota</dd></div>
+              <div><dt>Art Director</dt><dd>Airam Rubio</dd></div>
+              <div><dt>Production</dt><dd>Biorce</dd></div>
+              <div class="credit-video"><dt>Video</dt><dd><a href="https://www.youtube.com/watch?v=MzqR9R26UKY" target="_blank" rel="noopener noreferrer">YouTube</a></dd></div>
+          </dl>
+      </header>
+      <div class="project-media-pair" style="--cover-track: 1.776833fr; --video-track: 1.777778fr; --video-ratio: 16 / 9">
+        <img class="project-cover" src="./assets/covers/biorce.webp" alt="Biorce — project cover" width="1672" height="941" decoding="async">
+        <div class="project-video">
+          <button type="button" class="video-preview" id="video-1" data-video-id="MzqR9R26UKY" aria-label="Play Biorce commercial">
+            <img src="./assets/covers/biorce.webp" alt="">
+            <span class="video-play" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Airam Rubio’s portfolio. Selected screen projects.">
+  <title>Días sin ti · Airam Rubio</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./project-images.js" defer></script>
+  <script src="./site-language.js" defer></script>
+</head>
+<body>
+  <div class="site-paper" aria-hidden="true"></div>
+  <a class="skip" href="#contenido">Skip to content</a>
+  <header class="header wrap">
+    <div class="brand"><span>Airam Rubio</span><small class="brand-subtitle">Art Dept | Set Dec | Graphic Design | 3D Design | Construction plans</small></div>
+    <svg class="ink-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+          <filter id="printed-ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+            <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="11" result="noise"/>
+            <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .7 0 0 0 .51" result="grain"/>
+            <feComposite in="SourceGraphic" in2="grain" operator="in"/>
+          </filter>
+        </defs>
+      </svg>
+    <nav aria-label="Main navigation">
+      <a href="./projects-index.html">Index</a>
+      <a href="./index.html#work">Work</a>
+      <a href="./index.html#about">About</a>
+    </nav>
+  </header>
+  <main id="contenido" class="wrap">
+    <article class="detail">
+      <a class="back" href="./index.html#title-dias-sin-ti">Back to Work</a>
+      <header class="detail-heading">
+        <h1>Días sin ti</h1>
+        <dl class="credits">
+              <div><dt>Format</dt><dd>Short Film Adaptation</dd></div>
+              <div><dt>Worked</dt><dd>2022</dd></div>
+              <div><dt>Release</dt><dd>Date unavailable</dd></div>
+              <div><dt>Role</dt><dd>Props Master, Set Builder &amp; Set Dresser</dd></div>
+              <div><dt>Art Director</dt><dd>Alicia Simón &amp; Reyes Nuñez</dd></div>
+          </dl>
+      </header>
+      <section class="campaign-videos" aria-labelledby="project-video-heading">
+        <h2 id="project-video-heading">Short film excerpt</h2>
+        <video class="project-video-file" controls playsinline preload="none" aria-labelledby="project-video-heading" poster="./assets/stills/portfolio/dias-sin-ti-01.webp">
+          <source src="./assets/videos/dias-sin-ti.mp4" type="video/mp4">
+        </video>
+      </section>
+      <section class="project-stills" aria-label="Project stills">
+        <img src="./assets/stills/portfolio/dias-sin-ti-01.webp" alt="Días sin ti — still 1" width="1321" height="713" loading="lazy" decoding="async">
+        <img src="./assets/stills/portfolio/dias-sin-ti-02.webp" alt="Días sin ti — still 2" width="1328" height="713" loading="lazy" decoding="async">
+        <img src="./assets/stills/portfolio/dias-sin-ti-03.webp" alt="Días sin ti — still 3" width="1314" height="713" loading="lazy" decoding="async">
+      </section>
+    </article>
+  </main>
+</body>
+</html>
