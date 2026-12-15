@@ -1175,10 +1175,18 @@ html:has(.image-viewer[open]) { overflow: hidden; }
 #work img.cover:is(.cover-poster, .cover-original) { object-fit: contain; object-position: center bottom; }
 #work img.cover:is(.cover-poster, .cover-original) { object-position: left bottom; }
 @media (min-width: 1025px) {
-  #work .projects { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  #work .projects > .card { grid-column: span 3; }
-  #work .projects > .card:has(.cover-poster) { grid-column: span 2; }
-  #work .card-link > img.cover.cover-poster { aspect-ratio: 32 / 27; }
+  #work .projects {
+    --cover-gap: clamp(.85rem, 2vw, 1.65rem);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    column-gap: var(--cover-gap);
+    container-type: inline-size;
+  }
+  #work .projects > .card { flex: 0 0 calc((100% - var(--cover-gap)) / 2); }
+  #work .projects > .card:has(.cover-poster) { flex-basis: 25%; }
+  #work .card-link > .cover { height: calc((100cqw - var(--cover-gap)) * .28125); }
+  #work img.cover.cover-original { object-position: left top; }
 }
 #work .card-link:has(> .cover-poster) > h2 { margin-block-start: .28rem; }
 #work .card-link > h2 { margin-block-start: .4rem; }
