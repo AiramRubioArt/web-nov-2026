@@ -490,7 +490,11 @@ body:has(#about) {
     radial-gradient(ellipse 72% 54% at 91% 27%, #f2d8f5b8 2%, #fce5e5a8 42%, transparent 99%) top center / 100% clamp(42rem, 77vw, 72rem) no-repeat,
     radial-gradient(ellipse 60% 53% at 92% 100%, #d7d9ff 0%, #f3c5f5 37%, #fbc5d8a6 61%, transparent 100%) bottom center / 100% clamp(30rem, 57vw, 55rem) no-repeat,
     radial-gradient(ellipse 54% 60% at 48% 86%, #ffe0a6 2%, #ffc0a8 33%, #ffcbd4b8 57%, transparent 100%) bottom center / 100% clamp(37rem, 70vw, 66rem) no-repeat,
-    radial-gradient(ellipse 72% 54% at 91% 73%, #f2d8f5b8 2%, #fce5e5a8 42%, transparent 99%) bottom center / 100% clamp(42rem, 77vw, 72rem) no-repeat;
+    radial-gradient(ellipse 72% 54% at 91% 73%, #f2d8f5b8 2%, #fce5e5a8 42%, transparent 99%) bottom center / 100% clamp(42rem, 77vw, 72rem) no-repeat,
+    radial-gradient(ellipse 85% 20% at 92% 23%, #ded5f9a8, transparent),
+    radial-gradient(ellipse 90% 22% at 6% 46%, #ffcfb4a8, transparent),
+    radial-gradient(ellipse 90% 22% at 95% 70%, #e6cef4a8, transparent),
+    linear-gradient(180deg, #fff5ec 0%, #fae7ee 22%, #ffede1 45%, #f8e6f4 70%, #fff1e8 89%, #fce9f0 100%);
 }
 .header { background: transparent; border-bottom: 0; }
 .header::before { content: none; }
@@ -654,7 +658,7 @@ img.cover.cover-original { aspect-ratio: auto; object-fit: contain; }
 
 
 .work-jump { gap: .55rem; }
-.work-jump a, .work-jump button, .back-to-top {
+.work-jump a, .work-jump button, .back-to-top, .detail > a.back {
   display: inline-block;
   border: 1px solid currentColor;
   border-radius: 999px;
@@ -666,6 +670,9 @@ img.cover.cover-original { aspect-ratio: auto; object-fit: contain; }
   text-decoration: none;
 }
 .work-jump button { cursor: pointer; }
+.detail > a.back { background: var(--paper); }
+.detail > a.back:is(:hover, :focus-visible) { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+
 .work-jump button[aria-pressed="true"] {
   border-color: var(--accent);
   background: var(--accent);
