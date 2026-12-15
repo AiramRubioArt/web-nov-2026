@@ -1,6 +1,5 @@
 const typeFilters = document.querySelector('.work-jump');
 const roleFilters = document.querySelector('.work-roles');
-roleFilters.closest('details').open = window.matchMedia('(min-width: 781px)').matches;
 const selected = new Set();
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let filterAnimations = [];

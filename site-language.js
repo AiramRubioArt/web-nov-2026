@@ -131,6 +131,7 @@ const spanishRoles = new Map(Object.entries({
   'Set Dressing Assistant': 'Ay. ambientación',
   'Graphics Coordinator': 'Coordinadora gráfica',
   'Set Dresser': 'Decoradora de sets',
+  'Graphic Design': 'Diseño gráfico',
   'Graphic Designer': 'Diseñadora gráfica',
   'Art Assistant': 'Ayudante de arte',
   'Art Director': 'Directora de arte',
@@ -157,7 +158,7 @@ let language = (new URLSearchParams(location.search).get('lang') || storedLangua
 const picker = document.createElement('div');
 picker.className = 'language-switch';
 picker.setAttribute('role', 'group');
-picker.innerHTML = '<button type="button" lang="es" aria-label="Español">ESP</button><span aria-hidden="true">|</span><button type="button" lang="en" aria-label="English">ING</button>';
+picker.innerHTML = '<button type="button" lang="es" aria-label="Español">ESP</button><button type="button" lang="en" aria-label="English">ING</button>';
 document.querySelector('.header').append(picker);
 
 const backToTop = document.createElement('a');
