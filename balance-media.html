@@ -12,7 +12,15 @@
   <div class="site-paper" aria-hidden="true"></div>
   <a class="skip" href="#contenido">Skip to content</a>
   <header class="header wrap">
-    <div class="brand"><span>Airam Rubio</span><small class="brand-subtitle">Art Dept | Set Dec | Graphic Design | 3D Design | Construction plans</small></div>
+    <a class="header-logo" href="./index.html#about">
+      <img src="./assets/airam-rubio-logo.png" alt="Airam Rubio" width="2476" height="1910">
+    </a>
+    <svg class="ink-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+      <filter id="logo-ink" color-interpolation-filters="sRGB">
+        <feFlood class="header-logo-color" result="ink"/>
+        <feComposite in="ink" in2="SourceAlpha" operator="in"/>
+      </filter>
+    </svg>
     <svg class="ink-definitions" width="0" height="0" aria-hidden="true" focusable="false">
         <defs>
           <filter id="printed-ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
@@ -36,11 +44,12 @@
         <dl class="credits">
               <div><dt>Worked</dt><dd>Sep–Nov 2026</dd></div>
               <div><dt>Release</dt><dd>Date unavailable</dd></div>
-              <div><dt>Role</dt><dd>Set Dresser &amp; Graphic Designer</dd></div>
+              <div><dt>Role</dt><dd><span data-work-role="set-decoration" data-role-es="Ambientación">Set decoration</span> + <span data-work-role="graphic-design-coordinator" data-role-es="Coord. Diseño gráfico">Graphic desing coordinator</span></dd></div>
               <div><dt>Art Director</dt><dd>Llorenç Miquel</dd></div>
               <div><dt>Production</dt><dd>Balance Media Entertainment</dd></div>
           </dl>
       </header>
+      <img class="project-cover" src="./assets/covers/el-caso-olot.jpg" alt="El Caso Olot" width="1600" height="1200" decoding="async">
     </article>
   </main>
 </body>

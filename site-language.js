@@ -1,7 +1,28 @@
 const spanishText = new Map(Object.entries({
+  "Experimental documentary short": "Cortometraje documental experimental",
+  "Co-direction and art direction": "Co-dirección y dirección de arte",
+  "Duration": "Duración",
+  "Film credits": "Créditos del documental",
+  "Created by": "Creado por",
+  "Inspired by and starring": "Inspirado y protagonizado por",
+  "With the collaboration of": "Con la colaboración de",
+  "Gaffer": "Jefe de eléctricos",
+  "Sound Design": "Diseño sonoro",
+  "Location Sound": "Sonido directo",
+  "Script Supervisor": "Script",
+  "Makeup": "Maquillaje",
+  "Editing": "Edición y montaje",
+  "End Credits Song": "Canción de los créditos",
+  "Composer": "Composición musical",
+  "Music Arrangements and Supervision": "Arreglos y supervisión musical",
+  "Full short film": "Cortometraje completo",
+  "Full documentary": "Documental completo",
+  '29 January 2027': '29 de enero de 2027',
+  'Back to top': 'Volver arriba',
   'Skip to content': 'Saltar al contenido',
   'Main navigation': 'Navegación principal',
-  'Filter work categories': 'Filtrar proyectos por categoría',
+  'Filter by format': 'Filtrar por formato',
+  'Filter by job role': 'Filtrar por cargo',
   'Project stills': 'Fotogramas del proyecto',
   'Project cover': 'Portada del proyecto',
   'Index': 'Índice',
@@ -9,7 +30,8 @@ const spanishText = new Map(Object.entries({
   'Back to Work': 'Volver a proyectos',
   'About': 'Sobre mí',
   'Contact': 'Contacto',
-  'Fiction': 'Ficción',
+  'Short Films': 'Cortometrajes',
+  'Feature Films': 'Películas',
   'Commercials': 'Publicidad',
   'TV Shows': 'Programas de TV',
   'Music Videos': 'Videoclips',
@@ -17,6 +39,7 @@ const spanishText = new Map(Object.entries({
   '3D Design': 'Diseño 3D',
   'Cover': 'Portada',
   'Format': 'Formato',
+  'Episodes': 'Capítulos',
   'Worked': 'Fecha de trabajo',
   'Release': 'Estreno',
   'Role': 'Cargo',
@@ -33,6 +56,7 @@ const spanishText = new Map(Object.entries({
   'Coming soon': 'Próximamente',
   '2027 · Coming soon': '2027 · Próximamente',
   'TV Series': 'Serie de televisión',
+  'Series': 'Series',
   'TV Show · Season 2': 'Programa de televisión · Temporada 2',
   'Short Film': 'Cortometraje',
   'Feature Film': 'Largometraje',
@@ -45,7 +69,6 @@ const spanishText = new Map(Object.entries({
   'Commercial Campaign (2 Spots)': 'Campaña publicitaria (2 anuncios)',
   'Interview Series': 'Serie de entrevistas',
   'Social Video': 'Vídeo para redes sociales',
-  'Remake': 'Nueva versión',
   'Video': 'Vídeo',
   'Project video': 'Vídeo del proyecto',
   'Official trailer': 'Tráiler oficial',
@@ -63,13 +86,18 @@ const spanishText = new Map(Object.entries({
   'World premiere · 29th Málaga Film Festival': 'Estreno mundial · 29.º Festival de Málaga',
   'Airam Rubio’s portfolio. Selected screen projects.': 'Portafolio de Airam Rubio. Selección de proyectos audiovisuales.',
   'Photo viewer': 'Visor de fotos',
+  'Zoom controls': 'Controles de zoom',
+  'Zoom in': 'Ampliar',
+  'Zoom out': 'Reducir',
+  'Original view': 'Vista original',
+  'Image preview': 'Imagen ampliada',
   'Close photo': 'Cerrar foto',
   'Previous photo': 'Foto anterior',
   'Next photo': 'Foto siguiente',
   'Open photo': 'Abrir foto',
-  'Art Dept | Set Dec | Graphic Design | 3D Design | Construction plans': 'Departamento de arte | Decoración | Diseño gráfico | Diseño 3D | Planos de construcción',
-  'I work in the art department for film, television and commercials. Originally from Barcelona, I’m now based in Madrid. My experience spans set decoration, assistant art direction, graphics coordination and construction drawings. I’ve also led art direction on independent projects.': 'Trabajo en el departamento de arte para cine, televisión y publicidad. Soy de Barcelona y actualmente vivo en Madrid. Tengo experiencia en decoración de sets, ayudantía de dirección de arte, coordinación gráfica y planos de construcción. También he dirigido el departamento de arte en proyectos independientes.',
-  'I bring a practical, flexible approach to each production and am open to a range of art department roles.': 'Aporto un enfoque práctico y flexible a cada producción y estoy abierta a distintos puestos dentro del departamento de arte.',
+  'Art Department | Art Direction': 'Departamento de arte | Dirección artística',
+  "I work in the art department for film, television and commercials. I’m from Barcelona and currently based in Madrid. I have experience in set decoration, assistant art direction, graphic design coordination and 3D design (concepts, construction drawings and dressing plans). I’ve also led the art department on independent projects.": "Trabajo en el departamento de arte para cine, televisión y publicidad. Soy de Barcelona y actualmente vivo en Madrid. Tengo experiencia en ambientación/decoración, ayudantía de dirección de arte, coordinación de diseño gráfico y diseño 3d (concepts, planos de construcción, dressing plans). También he dirigido el departamento de arte en proyectos independientes.",
+  'I bring a practical, flexible approach to each production and am open to a range of art department roles.': 'Aporto un enfoque práctico y flexible a cada producción y estoy abierta a distintos roles dentro del departamento de arte.',
   'Proficient in SketchUp · Upper-intermediate English · Driving licence': 'Dominio de SketchUp · Inglés intermedio alto · Carné de conducir',
   'I hold a master’s degree in art direction from ESCAC, a master’s degree in graphic design and a degree in audiovisual communication from UIC, where I specialised in film. My training also includes a range of hands-on art and craft disciplines.': 'Tengo un máster en Dirección de Arte por la ESCAC, un máster en Diseño Gráfico y un grado en Comunicación Audiovisual por la UIC, donde me especialicé en cine. Mi formación también incluye diversas disciplinas artísticas y artesanales.',
   'Get in touch on LinkedIn': 'Contacta conmigo en LinkedIn',
@@ -98,15 +126,15 @@ const spanishText = new Map(Object.entries({
 const spanishRoles = new Map(Object.entries({
   'Art Department Assistant': 'Ayudante de departamento de arte',
   'Art Director Assistant': 'Ayudante de dirección de arte',
-  'Assistant Set Dresser': 'Ayudante de decoración',
-  'Set Dresser Assistant': 'Ayudante de decoración',
-  'Set Dressing Assistant': 'Ayudante de decoración',
+  'Assistant Set Dresser': 'Ay. ambientación',
+  'Set Dresser Assistant': 'Ay. ambientación',
+  'Set Dressing Assistant': 'Ay. ambientación',
   'Graphics Coordinator': 'Coordinadora gráfica',
   'Set Dresser': 'Decoradora de sets',
   'Graphic Designer': 'Diseñadora gráfica',
   'Art Assistant': 'Ayudante de arte',
   'Art Director': 'Directora de arte',
-  'Props Buyer': 'Compradora de atrezo',
+  'Props Buyer': 'Props buyer',
   'Set Builder': 'Constructora de decorados',
   'Props Master': 'Jefa de atrezo',
   'Costume Assistant': 'Ayudante de vestuario',
@@ -132,7 +160,15 @@ picker.setAttribute('role', 'group');
 picker.innerHTML = '<button type="button" lang="es" aria-label="Español">ESP</button><span aria-hidden="true">|</span><button type="button" lang="en" aria-label="English">ING</button>';
 document.querySelector('.header').append(picker);
 
+const backToTop = document.createElement('a');
+backToTop.className = 'back-to-top';
+backToTop.href = '#';
+backToTop.setAttribute('aria-label', 'Back to top');
+backToTop.textContent = '↑';
+document.body.append(backToTop);
+
 function translate(text, element) {
+  if (element.dataset.roleEs) return element.dataset.roleEs;
   const role = element.closest('dd');
   const field = role?.previousElementSibling?.textContent;
   if (field === 'Role' || field === 'Cargo') {
