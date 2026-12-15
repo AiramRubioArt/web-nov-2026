@@ -1185,7 +1185,10 @@ html:has(.image-viewer[open]) { overflow: hidden; }
 }
 @media (max-width: 1024px) { #work .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) {
-  #work .projects { gap: .9rem .65rem; }
+  #work .projects { gap: .9rem .45rem; margin-inline: -.25rem -.32rem; }
+  #work .card-link > .cover { aspect-ratio: 3 / 2; }
+  #work .card-link > img.cover { object-fit: contain; object-position: center bottom; }
+  #work .card-link > img.cover.cover-poster { object-position: left bottom; }
   #work .card-link > h2 { margin-block-start: .35rem; font-size: .9rem; line-height: 1.18; }
   #work .work-card-credit { font-size: .75rem; line-height: 1.35; }
   #work .work-card-year { display: block; margin-block-end: .12rem; }
