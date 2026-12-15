@@ -1156,7 +1156,7 @@ html:has(.image-viewer[open]) { overflow: hidden; }
 .work-category .card[hidden], .design-project[hidden], .work-roles:empty { display: none; }
 #work .projects {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
   gap: clamp(1rem, 2vw, 1.55rem) clamp(.85rem, 2vw, 1.65rem);
 }
@@ -1173,7 +1173,13 @@ html:has(.image-viewer[open]) { overflow: hidden; }
 }
 #work img.cover { object-fit: cover; }
 #work img.cover:is(.cover-poster, .cover-original) { object-fit: contain; object-position: center bottom; }
-#work img.cover.cover-poster { object-position: left bottom; }
+#work img.cover:is(.cover-poster, .cover-original) { object-position: left bottom; }
+@media (min-width: 1025px) {
+  #work .projects { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  #work .projects > .card { grid-column: span 3; }
+  #work .projects > .card:has(.cover-poster) { grid-column: span 2; }
+  #work .card-link > img.cover.cover-poster { aspect-ratio: 32 / 27; }
+}
 #work .card-link:has(> .cover-poster) > h2 { margin-block-start: .28rem; }
 #work .card-link > h2 { margin-block-start: .4rem; }
 #work .work-card-credit { margin-block-start: .18rem; }
@@ -1183,12 +1189,10 @@ html:has(.image-viewer[open]) { overflow: hidden; }
   text-align: start;
   overflow-wrap: anywhere;
 }
-@media (max-width: 1024px) { #work .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) {
   #work .projects { gap: .9rem .45rem; margin-inline: -.25rem -.32rem; }
   #work .card-link > .cover { aspect-ratio: 3 / 2; }
-  #work .card-link > img.cover { object-fit: contain; object-position: center bottom; }
-  #work .card-link > img.cover.cover-poster { object-position: left bottom; }
+  #work .card-link > img.cover { object-fit: contain; object-position: left bottom; }
   #work .card-link > h2 { margin-block-start: .35rem; font-size: .9rem; line-height: 1.18; }
   #work .work-card-credit { font-size: .75rem; line-height: 1.35; }
   #work .work-card-year { display: block; margin-block-end: .12rem; }
